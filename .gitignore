@@ -1,0 +1,122 @@
+############################
+# OS-level junk
+############################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+
+############################
+# Python
+############################
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Python test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+
+############################
+# Editors / IDEs
+############################
+
+# VS Code
+.vscode/
+
+# JetBrains (PyCharm, Rider, etc.)
+.idea/
+
+# Sublime
+*.sublime-workspace
+*.sublime-project
+
+
+############################
+# Chess / Engine artifacts
+############################
+
+# Stockfish binaries (keep source-controlled builds separate if needed)
+stockfish
+stockfish.exe
+stockfish_*
+*.nnue
+
+# Engine logs
+*.log
+
+
+############################
+# Generated chess outputs
+############################
+
+# Generated PGN files
+*.pgn
+
+# SVG / PNG / GIF boards or animations
+*.svg
+*.png
+*.gif
+
+# Temporary frame directories
+frames/
+output/
+renders/
+
+
+############################
+# Jupyter / analysis (optional)
+############################
+
+.ipynb_checkpoints/
+
+
+############################
+# Misc
+############################
+
+# Environment variables
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Command-line history
+.history
+
